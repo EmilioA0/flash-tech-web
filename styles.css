@@ -1,0 +1,241 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #080808;
+    color: white;
+}
+
+.contenedor {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #080808;
+    border-bottom: 1px solid #444;
+}
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #60C1E5;
+}
+
+.encabezado {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url("portada2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 20px 20px;
+}
+
+.encabezado h1 {
+    font-size: 3.5rem;
+    margin-bottom: 300px;
+    color: rgb(201, 28, 28);
+    transform: translateY(-40px);
+}
+
+.encabezado button {
+    font-size: xx-large;
+    background-color: rgb(21, 210, 21);
+    border-radius: 8px;
+    padding: 12px 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.encabezado button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+.quienes-somos {
+    background-color: #b0b0b0;
+    color: #111;
+    padding: 100px 20px;
+}
+
+.quienes-somos .contenedor {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.imagen-equipo {
+    width: 50%;
+    min-height: 350px;
+    background-color: #333;
+    background-image: url("equipo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.texto-equipo {
+    flex: 1;
+}
+
+.texto-equipo h2 {
+    font-size: 2.5rem;
+}
+
+.texto-equipo p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.servicios {
+    background-color: #252525;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.servicios h2 {
+    font-size: 2.5rem;
+}
+
+.grupo-servicios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.tarjeta {
+    flex: 1;
+    min-height: 300px;
+    padding: 30px;
+    background-color: #444;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.tarjeta h3 {
+    font-size: 1.7rem;
+}
+
+.tarjeta p {
+    line-height: 1.6;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    background-color: #555;
+}
+
+.modelos {
+    background-color: #b0b0b0;
+    color: #111;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.modelos h2 {
+    font-size: 2.5rem;
+}
+
+.modelos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.modelos li {
+    display: inline-block;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.contacto {
+    background-color: #202020;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contacto h2 {
+    font-size: 2.5rem;
+}
+
+.contacto a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    background-color: #60C1E5;
+    color: #080808;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.contacto a:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+footer {
+    background-color: #080808;
+    color: #aaa;
+    padding: 25px;
+    text-align: center;
+    border-top: 2px solid #60C1E5;
+}
+@media (max-width: 768px) {
+    .grupo-servicios {
+        flex-direction: column;
+    }
+    .quienes-somos .contenedor {
+    flex-direction: column;
+}
+
+.imagen-equipo {
+    width: 100%;
+    min-height: 250px;
+}
+header .contenedor {
+    flex-direction: column;
+    gap: 15px;
+}
+
+nav a {
+    margin: 0 8px;
+    font-size: 0.9rem;
+}
+}
